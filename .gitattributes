@@ -1,0 +1,3 @@
+* text=auto eol=lf
+Benchmark_Dataset/**/*.csv -text
+*.gz binary
